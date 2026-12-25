@@ -1,0 +1,4 @@
+CI/CD Pipeline Testing
+Project: Django Oscar
+Purpose: Verify GitHub Actions pipeline execution
+Test Case: TC01 - Automatic pipeline trigger
